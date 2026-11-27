@@ -1,27 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
+
 body {
-    font-family: Arial,  sans-serif; /* Familia de fuentes */
-    font-size: 20px; /* El tamaño de la fuente principal en el tag <p></p> */
-    font-weight: bold; /* El grosor de la fuente */
-    background-color: #f7f7f7; /* El color del fondo de la página web */
-    color: #05d93e; /* El color del texto*/ 
-    background-image: url('https://wallspic.com/es/tag/paisaje_natural/3840x2160'); /* La imagen de fondo de la página web */
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    line-height: 20px;
+    background-color: #fff;
+    color: #272727;
 }
-h1 {
-    color: #2009f4; /* El color de la cabecera */
-    font-size: 100px; /* El tamaño de la fuente de la cabecera */
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif, serif; /* La familia tipográfica utilizada en la cabecera */
-    text-align: center; /* La alineación del texto de la cabecera */
-    text-shadow: 2px 2px 4px #000000; /* La sombra del texto de la cabecera */
+
+h1, h2, p {
+    margin: 0;
 }
-button :hover {
-    background-color: #f8f8f8; /* Color de fondo del botón */
-    border: 1px solid #8C7853; /* Con borde */
-    color: rgba(10, 8, 8, 0); /* Color del texto del botón */
-    padding: 17px 35px; /* Espaciado interno del botón */
-    text-align: center; /* Alineación del texto dentro del botón */
-    text-decoration: none; /* Sin subrayado */
-    display: inline-block; /* Mostrar como bloque en línea */
-    font-size: 20px; /* Tamaño de la fuente del botón */
-    margin: 4px 2px; /* Margen alrededor del botón */
-    cursor: pointer; /* Cambiar el cursor al pasar sobre el botón */
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background-image: url("../img/back.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: left;
+    background-color: #CCE59D;
+    padding: 25vh 30px;
+    margin-bottom: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.header__text {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: fit-content;
+    text-align: right;
+}
+
+main {
+    padding: 0 30px 100px;
+}
+
+.main__title {
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.list {
+    display: flex;
+    justify-content: space-around;
+}
+
+.list__item a {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: inherit;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 24px;
+    border: 1px solid #EB8028;
+    transition: 0.2s;
+}
+.item__img {
+    object-fit: contain;
+    width: 150px;
+}
+
+.list__item a:hover {
+    box-shadow: 1px 1px 4px 4px #0EB07C;
+}
+
+.main__rez {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.rez__img {
+    object-fit: contain;
+    width: 300px;
+}
+
+.main__title--margin {
+    margin-bottom: 50px;
 }
